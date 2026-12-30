@@ -1,34 +1,13 @@
 {
   "collection_info": {
-    "start_date": "2026-11-29",
-    "end_date": "2026-12-29",
+    "start_date": "2026-11-30",
+    "end_date": "2026-12-30",
     "total_days": 31,
     "success_days": 27,
     "fail_days": 4,
-    "collected_at": "2026-12-29T05:41:16.658712"
+    "collected_at": "2026-12-30T04:41:42.728228"
   },
   "data": [
-    {
-      "date": "2026-11-29",
-      "has_data": true,
-      "us_market": [],
-      "asia_market": [
-        {
-          "symbol": "nikkei",
-          "name": "닛케이225",
-          "current_price": 60070.75,
-          "previous_close": 59289.52,
-          "change": 781.23,
-          "change_percent": 1.32,
-          "currency": "JPY",
-          "market_state": "CLOSED",
-          "timestamp": "2026-11-29T05:40:15.603984",
-          "date": "2026-11-29"
-        }
-      ],
-      "europe_market": [],
-      "total_count": 1
-    },
     {
       "date": "2026-11-30",
       "has_data": true,
@@ -42,7 +21,7 @@
           "change_percent": -0.37,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-11-30T05:40:15.603984",
+          "timestamp": "2026-11-30T04:40:46.525030",
           "date": "2026-11-30"
         },
         {
@@ -54,7 +33,7 @@
           "change_percent": 0.22,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-11-30T05:40:15.603984",
+          "timestamp": "2026-11-30T04:40:46.525030",
           "date": "2026-11-30"
         },
         {
@@ -66,7 +45,7 @@
           "change_percent": 0.89,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-11-30T05:40:15.603984",
+          "timestamp": "2026-11-30T04:40:46.525030",
           "date": "2026-11-30"
         }
       ],
@@ -80,7 +59,7 @@
           "change_percent": 1.32,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-11-30T05:40:15.603984",
+          "timestamp": "2026-11-30T04:40:46.525030",
           "date": "2026-11-30"
         },
         {
@@ -92,7 +71,7 @@
           "change_percent": 0.41,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-11-30T05:40:15.603984",
+          "timestamp": "2026-11-30T04:40:46.525030",
           "date": "2026-11-30"
         },
         {
@@ -104,7 +83,7 @@
           "change_percent": 2.05,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-11-30T05:40:15.603984",
+          "timestamp": "2026-11-30T04:40:46.525030",
           "date": "2026-11-30"
         },
         {
@@ -116,7 +95,7 @@
           "change_percent": 2.77,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-11-30T05:40:15.603984",
+          "timestamp": "2026-11-30T04:40:46.525030",
           "date": "2026-11-30"
         }
       ],
@@ -128,9 +107,9 @@
           "previous_close": 6121.19,
           "change": -29.1,
           "change_percent": -0.48,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-11-30T05:40:15.603984",
+          "timestamp": "2026-11-30T04:40:46.525030",
           "date": "2026-11-30"
         },
         {
@@ -142,7 +121,7 @@
           "change_percent": -0.04,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-11-30T05:40:15.603984",
+          "timestamp": "2026-11-30T04:40:46.525030",
           "date": "2026-11-30"
         },
         {
@@ -154,7 +133,7 @@
           "change_percent": -0.85,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-11-30T05:40:15.603984",
+          "timestamp": "2026-11-30T04:40:46.525030",
           "date": "2026-11-30"
         }
       ],
@@ -173,7 +152,7 @@
           "change_percent": 0.32,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-01T05:40:15.603984",
+          "timestamp": "2026-12-01T04:40:46.525030",
           "date": "2026-12-01"
         },
         {
@@ -185,7 +164,7 @@
           "change_percent": 0.48,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-01T05:40:15.603984",
+          "timestamp": "2026-12-01T04:40:46.525030",
           "date": "2026-12-01"
         },
         {
@@ -197,7 +176,7 @@
           "change_percent": 0.95,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-01T05:40:15.603984",
+          "timestamp": "2026-12-01T04:40:46.525030",
           "date": "2026-12-01"
         }
       ],
@@ -211,7 +190,7 @@
           "change_percent": 0.52,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-01T05:40:15.603984",
+          "timestamp": "2026-12-01T04:40:46.525030",
           "date": "2026-12-01"
         },
         {
@@ -223,7 +202,7 @@
           "change_percent": 0.71,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-01T05:40:15.603984",
+          "timestamp": "2026-12-01T04:40:46.525030",
           "date": "2026-12-01"
         },
         {
@@ -235,7 +214,7 @@
           "change_percent": 0.25,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-01T05:40:15.603984",
+          "timestamp": "2026-12-01T04:40:46.525030",
           "date": "2026-12-01"
         },
         {
@@ -247,7 +226,7 @@
           "change_percent": -0.3,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-01T05:40:15.603984",
+          "timestamp": "2026-12-01T04:40:46.525030",
           "date": "2026-12-01"
         }
       ],
@@ -259,9 +238,9 @@
           "previous_close": 6120.49,
           "change": 16.87,
           "change_percent": 0.28,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-01T05:40:15.603984",
+          "timestamp": "2026-12-01T04:40:46.525030",
           "date": "2026-12-01"
         },
         {
@@ -273,7 +252,7 @@
           "change_percent": 0.85,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-01T05:40:15.603984",
+          "timestamp": "2026-12-01T04:40:46.525030",
           "date": "2026-12-01"
         },
         {
@@ -285,7 +264,7 @@
           "change_percent": 0.0,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-01T05:40:15.603984",
+          "timestamp": "2026-12-01T04:40:46.525030",
           "date": "2026-12-01"
         }
       ],
@@ -304,7 +283,7 @@
           "change_percent": 0.6,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-02T05:40:15.603984",
+          "timestamp": "2026-12-02T04:40:46.525030",
           "date": "2026-12-02"
         },
         {
@@ -316,7 +295,7 @@
           "change_percent": 0.14,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-02T05:40:15.603984",
+          "timestamp": "2026-12-02T04:40:46.525030",
           "date": "2026-12-02"
         },
         {
@@ -328,7 +307,7 @@
           "change_percent": 0.03,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-02T05:40:15.603984",
+          "timestamp": "2026-12-02T04:40:46.525030",
           "date": "2026-12-02"
         }
       ],
@@ -342,7 +321,7 @@
           "change_percent": -0.08,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-02T05:40:15.603984",
+          "timestamp": "2026-12-02T04:40:46.525030",
           "date": "2026-12-02"
         },
         {
@@ -354,7 +333,7 @@
           "change_percent": 0.13,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-02T05:40:15.603984",
+          "timestamp": "2026-12-02T04:40:46.525030",
           "date": "2026-12-02"
         },
         {
@@ -366,7 +345,7 @@
           "change_percent": 0.34,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-02T05:40:15.603984",
+          "timestamp": "2026-12-02T04:40:46.525030",
           "date": "2026-12-02"
         },
         {
@@ -378,7 +357,7 @@
           "change_percent": 0.14,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-02T05:40:15.603984",
+          "timestamp": "2026-12-02T04:40:46.525030",
           "date": "2026-12-02"
         }
       ],
@@ -390,9 +369,9 @@
           "previous_close": 6139.71,
           "change": 70.88,
           "change_percent": 1.15,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-02T05:40:15.603984",
+          "timestamp": "2026-12-02T04:40:46.525030",
           "date": "2026-12-02"
         },
         {
@@ -404,7 +383,7 @@
           "change_percent": 1.28,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-02T05:40:15.603984",
+          "timestamp": "2026-12-02T04:40:46.525030",
           "date": "2026-12-02"
         },
         {
@@ -416,7 +395,7 @@
           "change_percent": 0.72,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-02T05:40:15.603984",
+          "timestamp": "2026-12-02T04:40:46.525030",
           "date": "2026-12-02"
         }
       ],
@@ -435,7 +414,7 @@
           "change_percent": 0.6,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-03T05:40:15.603984",
+          "timestamp": "2026-12-03T04:40:46.525030",
           "date": "2026-12-03"
         },
         {
@@ -447,7 +426,7 @@
           "change_percent": 0.67,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-03T05:40:15.603984",
+          "timestamp": "2026-12-03T04:40:46.525030",
           "date": "2026-12-03"
         },
         {
@@ -459,7 +438,7 @@
           "change_percent": 0.84,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-03T05:40:15.603984",
+          "timestamp": "2026-12-03T04:40:46.525030",
           "date": "2026-12-03"
         }
       ],
@@ -473,7 +452,7 @@
           "change_percent": 1.28,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-03T05:40:15.603984",
+          "timestamp": "2026-12-03T04:40:46.525030",
           "date": "2026-12-03"
         },
         {
@@ -485,7 +464,7 @@
           "change_percent": -0.69,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-03T05:40:15.603984",
+          "timestamp": "2026-12-03T04:40:46.525030",
           "date": "2026-12-03"
         },
         {
@@ -497,7 +476,7 @@
           "change_percent": 0.16,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-03T05:40:15.603984",
+          "timestamp": "2026-12-03T04:40:46.525030",
           "date": "2026-12-03"
         },
         {
@@ -509,7 +488,7 @@
           "change_percent": 0.23,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-03T05:40:15.603984",
+          "timestamp": "2026-12-03T04:40:46.525030",
           "date": "2026-12-03"
         }
       ],
@@ -521,9 +500,9 @@
           "previous_close": 6205.77,
           "change": 15.24,
           "change_percent": 0.25,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-03T05:40:15.603984",
+          "timestamp": "2026-12-03T04:40:46.525030",
           "date": "2026-12-03"
         },
         {
@@ -535,7 +514,7 @@
           "change_percent": 0.01,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-03T05:40:15.603984",
+          "timestamp": "2026-12-03T04:40:46.525030",
           "date": "2026-12-03"
         },
         {
@@ -547,7 +526,7 @@
           "change_percent": -0.27,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-03T05:40:15.603984",
+          "timestamp": "2026-12-03T04:40:46.525030",
           "date": "2026-12-03"
         }
       ],
@@ -566,7 +545,7 @@
           "change_percent": -0.75,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-04T05:40:15.603984",
+          "timestamp": "2026-12-04T04:40:46.525030",
           "date": "2026-12-04"
         },
         {
@@ -578,7 +557,7 @@
           "change_percent": -0.74,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-04T05:40:15.603984",
+          "timestamp": "2026-12-04T04:40:46.525030",
           "date": "2026-12-04"
         },
         {
@@ -590,7 +569,7 @@
           "change_percent": -0.79,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-04T05:40:15.603984",
+          "timestamp": "2026-12-04T04:40:46.525030",
           "date": "2026-12-04"
         }
       ],
@@ -604,7 +583,7 @@
           "change_percent": -2.79,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-04T05:40:15.603984",
+          "timestamp": "2026-12-04T04:40:46.525030",
           "date": "2026-12-04"
         },
         {
@@ -616,7 +595,7 @@
           "change_percent": -0.84,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-04T05:40:15.603984",
+          "timestamp": "2026-12-04T04:40:46.525030",
           "date": "2026-12-04"
         },
         {
@@ -628,7 +607,7 @@
           "change_percent": -1.82,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-04T05:40:15.603984",
+          "timestamp": "2026-12-04T04:40:46.525030",
           "date": "2026-12-04"
         },
         {
@@ -640,7 +619,7 @@
           "change_percent": -3.51,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-04T05:40:15.603984",
+          "timestamp": "2026-12-04T04:40:46.525030",
           "date": "2026-12-04"
         }
       ],
@@ -652,9 +631,9 @@
           "previous_close": 6218.39,
           "change": -16.85,
           "change_percent": -0.27,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-04T05:40:15.603984",
+          "timestamp": "2026-12-04T04:40:46.525030",
           "date": "2026-12-04"
         },
         {
@@ -666,7 +645,7 @@
           "change_percent": 0.45,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-04T05:40:15.603984",
+          "timestamp": "2026-12-04T04:40:46.525030",
           "date": "2026-12-04"
         },
         {
@@ -678,7 +657,7 @@
           "change_percent": 0.76,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-04T05:40:15.603984",
+          "timestamp": "2026-12-04T04:40:46.525030",
           "date": "2026-12-04"
         }
       ],
@@ -706,7 +685,7 @@
           "change_percent": -1.3,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-06T05:40:15.603984",
+          "timestamp": "2026-12-06T04:40:46.525030",
           "date": "2026-12-06"
         }
       ],
@@ -726,7 +705,7 @@
           "change_percent": -0.76,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-07T05:40:15.603984",
+          "timestamp": "2026-12-07T04:40:46.525030",
           "date": "2026-12-07"
         },
         {
@@ -738,7 +717,7 @@
           "change_percent": -0.5,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-07T05:40:15.603984",
+          "timestamp": "2026-12-07T04:40:46.525030",
           "date": "2026-12-07"
         },
         {
@@ -750,7 +729,7 @@
           "change_percent": -0.39,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-07T05:40:15.603984",
+          "timestamp": "2026-12-07T04:40:46.525030",
           "date": "2026-12-07"
         }
       ],
@@ -764,7 +743,7 @@
           "change_percent": -1.3,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-07T05:40:15.603984",
+          "timestamp": "2026-12-07T04:40:46.525030",
           "date": "2026-12-07"
         },
         {
@@ -776,7 +755,7 @@
           "change_percent": 0.07,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-07T05:40:15.603984",
+          "timestamp": "2026-12-07T04:40:46.525030",
           "date": "2026-12-07"
         },
         {
@@ -788,7 +767,7 @@
           "change_percent": -0.15,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-07T05:40:15.603984",
+          "timestamp": "2026-12-07T04:40:46.525030",
           "date": "2026-12-07"
         },
         {
@@ -800,7 +779,7 @@
           "change_percent": -0.06,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-07T05:40:15.603984",
+          "timestamp": "2026-12-07T04:40:46.525030",
           "date": "2026-12-07"
         }
       ],
@@ -812,9 +791,9 @@
           "previous_close": 6184.07,
           "change": 4.32,
           "change_percent": 0.07,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-07T05:40:15.603984",
+          "timestamp": "2026-12-07T04:40:46.525030",
           "date": "2026-12-07"
         },
         {
@@ -826,7 +805,7 @@
           "change_percent": 0.0,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-07T05:40:15.603984",
+          "timestamp": "2026-12-07T04:40:46.525030",
           "date": "2026-12-07"
         },
         {
@@ -838,7 +817,7 @@
           "change_percent": -0.1,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-07T05:40:15.603984",
+          "timestamp": "2026-12-07T04:40:46.525030",
           "date": "2026-12-07"
         }
       ],
@@ -857,7 +836,7 @@
           "change_percent": 0.57,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-08T05:40:15.603984",
+          "timestamp": "2026-12-08T04:40:46.525030",
           "date": "2026-12-08"
         },
         {
@@ -869,7 +848,7 @@
           "change_percent": 0.3,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-08T05:40:15.603984",
+          "timestamp": "2026-12-08T04:40:46.525030",
           "date": "2026-12-08"
         },
         {
@@ -881,7 +860,7 @@
           "change_percent": 0.53,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-08T05:40:15.603984",
+          "timestamp": "2026-12-08T04:40:46.525030",
           "date": "2026-12-08"
         }
       ],
@@ -895,7 +874,7 @@
           "change_percent": 1.58,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-08T05:40:15.603984",
+          "timestamp": "2026-12-08T04:40:46.525030",
           "date": "2026-12-08"
         },
         {
@@ -907,7 +886,7 @@
           "change_percent": 0.69,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-08T05:40:15.603984",
+          "timestamp": "2026-12-08T04:40:46.525030",
           "date": "2026-12-08"
         },
         {
@@ -919,7 +898,7 @@
           "change_percent": 1.1,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-08T05:40:15.603984",
+          "timestamp": "2026-12-08T04:40:46.525030",
           "date": "2026-12-08"
         },
         {
@@ -931,7 +910,7 @@
           "change_percent": 1.68,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-08T05:40:15.603984",
+          "timestamp": "2026-12-08T04:40:46.525030",
           "date": "2026-12-08"
         }
       ],
@@ -943,9 +922,9 @@
           "previous_close": 6211.6,
           "change": -37.73,
           "change_percent": -0.61,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-08T05:40:15.603984",
+          "timestamp": "2026-12-08T04:40:46.525030",
           "date": "2026-12-08"
         },
         {
@@ -957,7 +936,7 @@
           "change_percent": -0.23,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-08T05:40:15.603984",
+          "timestamp": "2026-12-08T04:40:46.525030",
           "date": "2026-12-08"
         },
         {
@@ -969,7 +948,7 @@
           "change_percent": -0.6,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-08T05:40:15.603984",
+          "timestamp": "2026-12-08T04:40:46.525030",
           "date": "2026-12-08"
         }
       ],
@@ -988,7 +967,7 @@
           "change_percent": 0.2,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-09T05:40:15.603984",
+          "timestamp": "2026-12-09T04:40:46.525030",
           "date": "2026-12-09"
         },
         {
@@ -1000,7 +979,7 @@
           "change_percent": 0.26,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-09T05:40:15.603984",
+          "timestamp": "2026-12-09T04:40:46.525030",
           "date": "2026-12-09"
         },
         {
@@ -1012,7 +991,7 @@
           "change_percent": 0.6,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-09T05:40:15.603984",
+          "timestamp": "2026-12-09T04:40:46.525030",
           "date": "2026-12-09"
         }
       ],
@@ -1026,7 +1005,7 @@
           "change_percent": -0.34,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-09T05:40:15.603984",
+          "timestamp": "2026-12-09T04:40:46.525030",
           "date": "2026-12-09"
         },
         {
@@ -1038,7 +1017,7 @@
           "change_percent": 0.15,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-09T05:40:15.603984",
+          "timestamp": "2026-12-09T04:40:46.525030",
           "date": "2026-12-09"
         },
         {
@@ -1050,7 +1029,7 @@
           "change_percent": 0.14,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-09T05:40:15.603984",
+          "timestamp": "2026-12-09T04:40:46.525030",
           "date": "2026-12-09"
         },
         {
@@ -1062,7 +1041,7 @@
           "change_percent": -0.17,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-09T05:40:15.603984",
+          "timestamp": "2026-12-09T04:40:46.525030",
           "date": "2026-12-09"
         }
       ],
@@ -1074,9 +1053,9 @@
           "previous_close": 6191.08,
           "change": 19.22,
           "change_percent": 0.31,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-09T05:40:15.603984",
+          "timestamp": "2026-12-09T04:40:46.525030",
           "date": "2026-12-09"
         },
         {
@@ -1088,7 +1067,7 @@
           "change_percent": 0.24,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-09T05:40:15.603984",
+          "timestamp": "2026-12-09T04:40:46.525030",
           "date": "2026-12-09"
         },
         {
@@ -1100,7 +1079,7 @@
           "change_percent": 0.36,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-09T05:40:15.603984",
+          "timestamp": "2026-12-09T04:40:46.525030",
           "date": "2026-12-09"
         }
       ],
@@ -1119,7 +1098,7 @@
           "change_percent": -2.31,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-10T05:40:15.603984",
+          "timestamp": "2026-12-10T04:40:46.525030",
           "date": "2026-12-10"
         },
         {
@@ -1131,7 +1110,7 @@
           "change_percent": -2.21,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-10T05:40:15.603984",
+          "timestamp": "2026-12-10T04:40:46.525030",
           "date": "2026-12-10"
         },
         {
@@ -1143,7 +1122,7 @@
           "change_percent": -2.25,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-10T05:40:15.603984",
+          "timestamp": "2026-12-10T04:40:46.525030",
           "date": "2026-12-10"
         }
       ],
@@ -1157,7 +1136,7 @@
           "change_percent": 0.15,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-10T05:40:15.603984",
+          "timestamp": "2026-12-10T04:40:46.525030",
           "date": "2026-12-10"
         },
         {
@@ -1169,7 +1148,7 @@
           "change_percent": 0.34,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-10T05:40:15.603984",
+          "timestamp": "2026-12-10T04:40:46.525030",
           "date": "2026-12-10"
         },
         {
@@ -1181,7 +1160,7 @@
           "change_percent": 0.16,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-10T05:40:15.603984",
+          "timestamp": "2026-12-10T04:40:46.525030",
           "date": "2026-12-10"
         },
         {
@@ -1193,7 +1172,7 @@
           "change_percent": 0.64,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-10T05:40:15.603984",
+          "timestamp": "2026-12-10T04:40:46.525030",
           "date": "2026-12-10"
         }
       ],
@@ -1205,9 +1184,9 @@
           "previous_close": 6195.97,
           "change": -75.01,
           "change_percent": -1.21,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-10T05:40:15.603984",
+          "timestamp": "2026-12-10T04:40:46.525030",
           "date": "2026-12-10"
         },
         {
@@ -1219,7 +1198,7 @@
           "change_percent": -0.92,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-10T05:40:15.603984",
+          "timestamp": "2026-12-10T04:40:46.525030",
           "date": "2026-12-10"
         },
         {
@@ -1231,7 +1210,7 @@
           "change_percent": -1.19,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-10T05:40:15.603984",
+          "timestamp": "2026-12-10T04:40:46.525030",
           "date": "2026-12-10"
         }
       ],
@@ -1250,7 +1229,7 @@
           "change_percent": 0.05,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-11T05:40:15.603984",
+          "timestamp": "2026-12-11T04:40:46.525030",
           "date": "2026-12-11"
         },
         {
@@ -1262,7 +1241,7 @@
           "change_percent": 0.43,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-11T05:40:15.603984",
+          "timestamp": "2026-12-11T04:40:46.525030",
           "date": "2026-12-11"
         },
         {
@@ -1274,7 +1253,7 @@
           "change_percent": 0.98,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-11T05:40:15.603984",
+          "timestamp": "2026-12-11T04:40:46.525030",
           "date": "2026-12-11"
         }
       ],
@@ -1288,7 +1267,7 @@
           "change_percent": -2.13,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-11T05:40:15.603984",
+          "timestamp": "2026-12-11T04:40:46.525030",
           "date": "2026-12-11"
         },
         {
@@ -1300,7 +1279,7 @@
           "change_percent": 0.83,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-11T05:40:15.603984",
+          "timestamp": "2026-12-11T04:40:46.525030",
           "date": "2026-12-11"
         },
         {
@@ -1312,7 +1291,7 @@
           "change_percent": 0.34,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-11T05:40:15.603984",
+          "timestamp": "2026-12-11T04:40:46.525030",
           "date": "2026-12-11"
         },
         {
@@ -1324,7 +1303,7 @@
           "change_percent": 1.06,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-11T05:40:15.603984",
+          "timestamp": "2026-12-11T04:40:46.525030",
           "date": "2026-12-11"
         }
       ],
@@ -1336,9 +1315,9 @@
           "previous_close": 6076.77,
           "change": -1.34,
           "change_percent": -0.02,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-11T05:40:15.603984",
+          "timestamp": "2026-12-11T04:40:46.525030",
           "date": "2026-12-11"
         },
         {
@@ -1350,7 +1329,7 @@
           "change_percent": -0.79,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-11T05:40:15.603984",
+          "timestamp": "2026-12-11T04:40:46.525030",
           "date": "2026-12-11"
         },
         {
@@ -1362,7 +1341,7 @@
           "change_percent": 0.8,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-11T05:40:15.603984",
+          "timestamp": "2026-12-11T04:40:46.525030",
           "date": "2026-12-11"
         }
       ],
@@ -1390,7 +1369,7 @@
           "change_percent": 0.97,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-13T05:40:15.603984",
+          "timestamp": "2026-12-13T04:40:46.525030",
           "date": "2026-12-13"
         }
       ],
@@ -1410,7 +1389,7 @@
           "change_percent": -1.06,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-14T05:40:15.603984",
+          "timestamp": "2026-12-14T04:40:46.525030",
           "date": "2026-12-14"
         },
         {
@@ -1422,7 +1401,7 @@
           "change_percent": -1.37,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-14T05:40:15.603984",
+          "timestamp": "2026-12-14T04:40:46.525030",
           "date": "2026-12-14"
         },
         {
@@ -1434,7 +1413,7 @@
           "change_percent": -1.33,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-14T05:40:15.603984",
+          "timestamp": "2026-12-14T04:40:46.525030",
           "date": "2026-12-14"
         }
       ],
@@ -1448,7 +1427,7 @@
           "change_percent": 0.97,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-14T05:40:15.603984",
+          "timestamp": "2026-12-14T04:40:46.525030",
           "date": "2026-12-14"
         },
         {
@@ -1460,7 +1439,7 @@
           "change_percent": -0.25,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-14T05:40:15.603984",
+          "timestamp": "2026-12-14T04:40:46.525030",
           "date": "2026-12-14"
         },
         {
@@ -1472,7 +1451,7 @@
           "change_percent": 0.07,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-14T05:40:15.603984",
+          "timestamp": "2026-12-14T04:40:46.525030",
           "date": "2026-12-14"
         },
         {
@@ -1484,7 +1463,7 @@
           "change_percent": -0.04,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-14T05:40:15.603984",
+          "timestamp": "2026-12-14T04:40:46.525030",
           "date": "2026-12-14"
         }
       ],
@@ -1496,9 +1475,9 @@
           "previous_close": 6076.96,
           "change": -1.81,
           "change_percent": -0.03,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-14T05:40:15.603984",
+          "timestamp": "2026-12-14T04:40:46.525030",
           "date": "2026-12-14"
         },
         {
@@ -1510,7 +1489,7 @@
           "change_percent": -0.32,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-14T05:40:15.603984",
+          "timestamp": "2026-12-14T04:40:46.525030",
           "date": "2026-12-14"
         },
         {
@@ -1522,7 +1501,7 @@
           "change_percent": -0.03,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-14T05:40:15.603984",
+          "timestamp": "2026-12-14T04:40:46.525030",
           "date": "2026-12-14"
         }
       ],
@@ -1541,7 +1520,7 @@
           "change_percent": -1.79,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-15T05:40:15.603984",
+          "timestamp": "2026-12-15T04:40:46.525030",
           "date": "2026-12-15"
         },
         {
@@ -1553,7 +1532,7 @@
           "change_percent": -1.79,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-15T05:40:15.603984",
+          "timestamp": "2026-12-15T04:40:46.525030",
           "date": "2026-12-15"
         },
         {
@@ -1565,7 +1544,7 @@
           "change_percent": -1.78,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-15T05:40:15.603984",
+          "timestamp": "2026-12-15T04:40:46.525030",
           "date": "2026-12-15"
         }
       ],
@@ -1579,7 +1558,7 @@
           "change_percent": -0.28,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-15T05:40:15.603984",
+          "timestamp": "2026-12-15T04:40:46.525030",
           "date": "2026-12-15"
         },
         {
@@ -1591,7 +1570,7 @@
           "change_percent": 0.35,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-15T05:40:15.603984",
+          "timestamp": "2026-12-15T04:40:46.525030",
           "date": "2026-12-15"
         },
         {
@@ -1603,7 +1582,7 @@
           "change_percent": 0.33,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-15T05:40:15.603984",
+          "timestamp": "2026-12-15T04:40:46.525030",
           "date": "2026-12-15"
         },
         {
@@ -1615,7 +1594,7 @@
           "change_percent": 0.76,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-15T05:40:15.603984",
+          "timestamp": "2026-12-15T04:40:46.525030",
           "date": "2026-12-15"
         }
       ],
@@ -1627,9 +1606,9 @@
           "previous_close": 6068.43,
           "change": -60.13,
           "change_percent": -0.99,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-15T05:40:15.603984",
+          "timestamp": "2026-12-15T04:40:46.525030",
           "date": "2026-12-15"
         },
         {
@@ -1641,7 +1620,7 @@
           "change_percent": -1.43,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-15T05:40:15.603984",
+          "timestamp": "2026-12-15T04:40:46.525030",
           "date": "2026-12-15"
         },
         {
@@ -1653,7 +1632,7 @@
           "change_percent": -0.71,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-15T05:40:15.603984",
+          "timestamp": "2026-12-15T04:40:46.525030",
           "date": "2026-12-15"
         }
       ],
@@ -1672,7 +1651,7 @@
           "change_percent": 0.31,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-16T05:40:15.603984",
+          "timestamp": "2026-12-16T04:40:46.525030",
           "date": "2026-12-16"
         },
         {
@@ -1684,7 +1663,7 @@
           "change_percent": 0.64,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-16T05:40:15.603984",
+          "timestamp": "2026-12-16T04:40:46.525030",
           "date": "2026-12-16"
         },
         {
@@ -1696,7 +1675,7 @@
           "change_percent": 0.42,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-16T05:40:15.603984",
+          "timestamp": "2026-12-16T04:40:46.525030",
           "date": "2026-12-16"
         }
       ],
@@ -1710,7 +1689,7 @@
           "change_percent": 0.95,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-16T05:40:15.603984",
+          "timestamp": "2026-12-16T04:40:46.525030",
           "date": "2026-12-16"
         },
         {
@@ -1722,7 +1701,7 @@
           "change_percent": 0.68,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-16T05:40:15.603984",
+          "timestamp": "2026-12-16T04:40:46.525030",
           "date": "2026-12-16"
         },
         {
@@ -1734,7 +1713,7 @@
           "change_percent": 0.38,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-16T05:40:15.603984",
+          "timestamp": "2026-12-16T04:40:46.525030",
           "date": "2026-12-16"
         },
         {
@@ -1746,7 +1725,7 @@
           "change_percent": 1.05,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-16T05:40:15.603984",
+          "timestamp": "2026-12-16T04:40:46.525030",
           "date": "2026-12-16"
         }
       ],
@@ -1758,9 +1737,9 @@
           "previous_close": 6004.84,
           "change": -56.12,
           "change_percent": -0.93,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-16T05:40:15.603984",
+          "timestamp": "2026-12-16T04:40:46.525030",
           "date": "2026-12-16"
         },
         {
@@ -1772,7 +1751,7 @@
           "change_percent": -1.03,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-16T05:40:15.603984",
+          "timestamp": "2026-12-16T04:40:46.525030",
           "date": "2026-12-16"
         },
         {
@@ -1784,7 +1763,7 @@
           "change_percent": -0.9,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-16T05:40:15.603984",
+          "timestamp": "2026-12-16T04:40:46.525030",
           "date": "2026-12-16"
         }
       ],
@@ -1803,7 +1782,7 @@
           "change_percent": 1.54,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-17T05:40:15.603984",
+          "timestamp": "2026-12-17T04:40:46.525030",
           "date": "2026-12-17"
         },
         {
@@ -1815,7 +1794,7 @@
           "change_percent": 2.0,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-17T05:40:15.603984",
+          "timestamp": "2026-12-17T04:40:46.525030",
           "date": "2026-12-17"
         },
         {
@@ -1827,7 +1806,7 @@
           "change_percent": 2.26,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-17T05:40:15.603984",
+          "timestamp": "2026-12-17T04:40:46.525030",
           "date": "2026-12-17"
         }
       ],
@@ -1841,7 +1820,7 @@
           "change_percent": 2.12,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-17T05:40:15.603984",
+          "timestamp": "2026-12-17T04:40:46.525030",
           "date": "2026-12-17"
         },
         {
@@ -1853,7 +1832,7 @@
           "change_percent": 0.14,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-17T05:40:15.603984",
+          "timestamp": "2026-12-17T04:40:46.525030",
           "date": "2026-12-17"
         },
         {
@@ -1865,7 +1844,7 @@
           "change_percent": -0.32,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-17T05:40:15.603984",
+          "timestamp": "2026-12-17T04:40:46.525030",
           "date": "2026-12-17"
         },
         {
@@ -1877,7 +1856,7 @@
           "change_percent": -0.37,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-17T05:40:15.603984",
+          "timestamp": "2026-12-17T04:40:46.525030",
           "date": "2026-12-17"
         }
       ],
@@ -1889,9 +1868,9 @@
           "previous_close": 5981.62,
           "change": 69.66,
           "change_percent": 1.16,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-17T05:40:15.603984",
+          "timestamp": "2026-12-17T04:40:46.525030",
           "date": "2026-12-17"
         },
         {
@@ -1903,7 +1882,7 @@
           "change_percent": 0.95,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-17T05:40:15.603984",
+          "timestamp": "2026-12-17T04:40:46.525030",
           "date": "2026-12-17"
         },
         {
@@ -1915,7 +1894,7 @@
           "change_percent": 0.47,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-17T05:40:15.603984",
+          "timestamp": "2026-12-17T04:40:46.525030",
           "date": "2026-12-17"
         }
       ],
@@ -1934,7 +1913,7 @@
           "change_percent": 0.85,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-18T05:40:15.603984",
+          "timestamp": "2026-12-18T04:40:46.525030",
           "date": "2026-12-18"
         },
         {
@@ -1946,7 +1925,7 @@
           "change_percent": 1.42,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-18T05:40:15.603984",
+          "timestamp": "2026-12-18T04:40:46.525030",
           "date": "2026-12-18"
         },
         {
@@ -1958,7 +1937,7 @@
           "change_percent": 2.0,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-18T05:40:15.603984",
+          "timestamp": "2026-12-18T04:40:46.525030",
           "date": "2026-12-18"
         }
       ],
@@ -1972,7 +1951,7 @@
           "change_percent": 0.52,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-18T05:40:15.603984",
+          "timestamp": "2026-12-18T04:40:46.525030",
           "date": "2026-12-18"
         },
         {
@@ -1984,7 +1963,7 @@
           "change_percent": -0.17,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-18T05:40:15.603984",
+          "timestamp": "2026-12-18T04:40:46.525030",
           "date": "2026-12-18"
         },
         {
@@ -1996,7 +1975,7 @@
           "change_percent": -0.17,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-18T05:40:15.603984",
+          "timestamp": "2026-12-18T04:40:46.525030",
           "date": "2026-12-18"
         },
         {
@@ -2008,7 +1987,7 @@
           "change_percent": -1.71,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-18T05:40:15.603984",
+          "timestamp": "2026-12-18T04:40:46.525030",
           "date": "2026-12-18"
         }
       ],
@@ -2020,9 +1999,9 @@
           "previous_close": 6050.15,
           "change": 70.44,
           "change_percent": 1.16,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-18T05:40:15.603984",
+          "timestamp": "2026-12-18T04:40:46.525030",
           "date": "2026-12-18"
         },
         {
@@ -2034,7 +2013,7 @@
           "change_percent": 0.84,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-18T05:40:15.603984",
+          "timestamp": "2026-12-18T04:40:46.525030",
           "date": "2026-12-18"
         },
         {
@@ -2046,7 +2025,7 @@
           "change_percent": 1.21,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-18T05:40:15.603984",
+          "timestamp": "2026-12-18T04:40:46.525030",
           "date": "2026-12-18"
         }
       ],
@@ -2074,7 +2053,7 @@
           "change_percent": 0.63,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-20T05:40:15.603984",
+          "timestamp": "2026-12-20T04:40:46.525030",
           "date": "2026-12-20"
         }
       ],
@@ -2094,7 +2073,7 @@
           "change_percent": 0.17,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-21T05:40:15.603984",
+          "timestamp": "2026-12-21T04:40:46.525030",
           "date": "2026-12-21"
         },
         {
@@ -2106,7 +2085,7 @@
           "change_percent": 0.05,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-21T05:40:15.603984",
+          "timestamp": "2026-12-21T04:40:46.525030",
           "date": "2026-12-21"
         },
         {
@@ -2118,7 +2097,7 @@
           "change_percent": -0.21,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-21T05:40:15.603984",
+          "timestamp": "2026-12-21T04:40:46.525030",
           "date": "2026-12-21"
         }
       ],
@@ -2132,7 +2111,7 @@
           "change_percent": 0.63,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-21T05:40:15.603984",
+          "timestamp": "2026-12-21T04:40:46.525030",
           "date": "2026-12-21"
         },
         {
@@ -2144,7 +2123,7 @@
           "change_percent": 0.8,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-21T05:40:15.603984",
+          "timestamp": "2026-12-21T04:40:46.525030",
           "date": "2026-12-21"
         },
         {
@@ -2156,7 +2135,7 @@
           "change_percent": 0.29,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-21T05:40:15.603984",
+          "timestamp": "2026-12-21T04:40:46.525030",
           "date": "2026-12-21"
         },
         {
@@ -2168,7 +2147,7 @@
           "change_percent": 0.87,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-21T05:40:15.603984",
+          "timestamp": "2026-12-21T04:40:46.525030",
           "date": "2026-12-21"
         }
       ],
@@ -2180,9 +2159,9 @@
           "previous_close": 6125.06,
           "change": 35.2,
           "change_percent": 0.57,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-21T05:40:15.603984",
+          "timestamp": "2026-12-21T04:40:46.525030",
           "date": "2026-12-21"
         },
         {
@@ -2194,7 +2173,7 @@
           "change_percent": 0.64,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-21T05:40:15.603984",
+          "timestamp": "2026-12-21T04:40:46.525030",
           "date": "2026-12-21"
         },
         {
@@ -2206,7 +2185,7 @@
           "change_percent": 0.41,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-21T05:40:15.603984",
+          "timestamp": "2026-12-21T04:40:46.525030",
           "date": "2026-12-21"
         }
       ],
@@ -2225,7 +2204,7 @@
           "change_percent": -0.01,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-22T05:40:15.603984",
+          "timestamp": "2026-12-22T04:40:46.525030",
           "date": "2026-12-22"
         },
         {
@@ -2237,7 +2216,7 @@
           "change_percent": 0.06,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-22T05:40:15.603984",
+          "timestamp": "2026-12-22T04:40:46.525030",
           "date": "2026-12-22"
         },
         {
@@ -2249,7 +2228,7 @@
           "change_percent": 0.03,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-22T05:40:15.603984",
+          "timestamp": "2026-12-22T04:40:46.525030",
           "date": "2026-12-22"
         }
       ],
@@ -2263,7 +2242,7 @@
           "change_percent": -0.62,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-22T05:40:15.603984",
+          "timestamp": "2026-12-22T04:40:46.525030",
           "date": "2026-12-22"
         },
         {
@@ -2275,7 +2254,7 @@
           "change_percent": 0.15,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-22T05:40:15.603984",
+          "timestamp": "2026-12-22T04:40:46.525030",
           "date": "2026-12-22"
         },
         {
@@ -2287,7 +2266,7 @@
           "change_percent": -0.48,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-22T05:40:15.603984",
+          "timestamp": "2026-12-22T04:40:46.525030",
           "date": "2026-12-22"
         },
         {
@@ -2299,7 +2278,7 @@
           "change_percent": -1.75,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-22T05:40:15.603984",
+          "timestamp": "2026-12-22T04:40:46.525030",
           "date": "2026-12-22"
         }
       ],
@@ -2311,9 +2290,9 @@
           "previous_close": 6180.61,
           "change": -7.58,
           "change_percent": -0.12,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-22T05:40:15.603984",
+          "timestamp": "2026-12-22T04:40:46.525030",
           "date": "2026-12-22"
         },
         {
@@ -2325,7 +2304,7 @@
           "change_percent": 0.45,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-22T05:40:15.603984",
+          "timestamp": "2026-12-22T04:40:46.525030",
           "date": "2026-12-22"
         },
         {
@@ -2337,7 +2316,7 @@
           "change_percent": -0.12,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-22T05:40:15.603984",
+          "timestamp": "2026-12-22T04:40:46.525030",
           "date": "2026-12-22"
         }
       ],
@@ -2356,7 +2335,7 @@
           "change_percent": 0.53,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-23T05:40:15.603984",
+          "timestamp": "2026-12-23T04:40:46.525030",
           "date": "2026-12-23"
         },
         {
@@ -2368,7 +2347,7 @@
           "change_percent": 0.84,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-23T05:40:15.603984",
+          "timestamp": "2026-12-23T04:40:46.525030",
           "date": "2026-12-23"
         },
         {
@@ -2380,7 +2359,7 @@
           "change_percent": 1.24,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-23T05:40:15.603984",
+          "timestamp": "2026-12-23T04:40:46.525030",
           "date": "2026-12-23"
         }
       ],
@@ -2394,7 +2373,7 @@
           "change_percent": -1.06,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-23T05:40:15.603984",
+          "timestamp": "2026-12-23T04:40:46.525030",
           "date": "2026-12-23"
         },
         {
@@ -2406,7 +2385,7 @@
           "change_percent": 0.76,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-23T05:40:15.603984",
+          "timestamp": "2026-12-23T04:40:46.525030",
           "date": "2026-12-23"
         },
         {
@@ -2418,7 +2397,7 @@
           "change_percent": -0.39,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-23T05:40:15.603984",
+          "timestamp": "2026-12-23T04:40:46.525030",
           "date": "2026-12-23"
         },
         {
@@ -2430,7 +2409,7 @@
           "change_percent": -1.61,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-23T05:40:15.603984",
+          "timestamp": "2026-12-23T04:40:46.525030",
           "date": "2026-12-23"
         }
       ],
@@ -2442,9 +2421,9 @@
           "previous_close": 6187.53,
           "change": 53.97,
           "change_percent": 0.87,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-23T05:40:15.603984",
+          "timestamp": "2026-12-23T04:40:46.525030",
           "date": "2026-12-23"
         },
         {
@@ -2456,7 +2435,7 @@
           "change_percent": 0.97,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-23T05:40:15.603984",
+          "timestamp": "2026-12-23T04:40:46.525030",
           "date": "2026-12-23"
         },
         {
@@ -2468,7 +2447,7 @@
           "change_percent": 0.53,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-23T05:40:15.603984",
+          "timestamp": "2026-12-23T04:40:46.525030",
           "date": "2026-12-23"
         }
       ],
@@ -2487,7 +2466,7 @@
           "change_percent": 0.61,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-24T05:40:15.603984",
+          "timestamp": "2026-12-24T04:40:46.525030",
           "date": "2026-12-24"
         },
         {
@@ -2499,7 +2478,7 @@
           "change_percent": 0.47,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-24T05:40:15.603984",
+          "timestamp": "2026-12-24T04:40:46.525030",
           "date": "2026-12-24"
         },
         {
@@ -2511,7 +2490,7 @@
           "change_percent": 0.3,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-24T05:40:15.603984",
+          "timestamp": "2026-12-24T04:40:46.525030",
           "date": "2026-12-24"
         }
       ],
@@ -2525,7 +2504,7 @@
           "change_percent": -0.12,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-24T05:40:15.603984",
+          "timestamp": "2026-12-24T04:40:46.525030",
           "date": "2026-12-24"
         },
         {
@@ -2537,7 +2516,7 @@
           "change_percent": 0.82,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-24T05:40:15.603984",
+          "timestamp": "2026-12-24T04:40:46.525030",
           "date": "2026-12-24"
         },
         {
@@ -2549,7 +2528,7 @@
           "change_percent": 0.15,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-24T05:40:15.603984",
+          "timestamp": "2026-12-24T04:40:46.525030",
           "date": "2026-12-24"
         },
         {
@@ -2561,7 +2540,7 @@
           "change_percent": -0.02,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-24T05:40:15.603984",
+          "timestamp": "2026-12-24T04:40:46.525030",
           "date": "2026-12-24"
         }
       ],
@@ -2575,7 +2554,7 @@
           "change_percent": 0.29,
           "currency": "GBP",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-24T05:40:15.603984",
+          "timestamp": "2026-12-24T04:40:46.525030",
           "date": "2026-12-24"
         }
       ],
@@ -2595,7 +2574,7 @@
           "change_percent": -0.41,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-25T05:40:15.603984",
+          "timestamp": "2026-12-25T04:40:46.525030",
           "date": "2026-12-25"
         },
         {
@@ -2607,7 +2586,7 @@
           "change_percent": -0.56,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-25T05:40:15.603984",
+          "timestamp": "2026-12-25T04:40:46.525030",
           "date": "2026-12-25"
         },
         {
@@ -2619,25 +2598,12 @@
           "change_percent": -1.31,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-25T05:40:15.603984",
+          "timestamp": "2026-12-25T04:40:46.525030",
           "date": "2026-12-25"
         }
       ],
-      "europe_market": [
-        {
-          "symbol": "ftse",
-          "name": "FTSE 100",
-          "current_price": 10938.0,
-          "previous_close": 10906.67,
-          "change": 31.33,
-          "change_percent": 0.29,
-          "currency": "GBP",
-          "market_state": "CLOSED",
-          "timestamp": "2026-12-25T05:40:15.603984",
-          "date": "2026-12-25"
-        }
-      ],
-      "total_count": 4
+      "europe_market": [],
+      "total_count": 3
     },
     {
       "date": "2026-12-26",
@@ -2661,7 +2627,7 @@
           "change_percent": -0.26,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-27T05:40:15.603984",
+          "timestamp": "2026-12-27T04:40:46.525030",
           "date": "2026-12-27"
         }
       ],
@@ -2681,7 +2647,7 @@
           "change_percent": 0.05,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-28T05:40:15.603984",
+          "timestamp": "2026-12-28T04:40:46.525030",
           "date": "2026-12-28"
         },
         {
@@ -2693,7 +2659,7 @@
           "change_percent": 0.32,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-28T05:40:15.603984",
+          "timestamp": "2026-12-28T04:40:46.525030",
           "date": "2026-12-28"
         },
         {
@@ -2705,7 +2671,7 @@
           "change_percent": 0.23,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-28T05:40:15.603984",
+          "timestamp": "2026-12-28T04:40:46.525030",
           "date": "2026-12-28"
         }
       ],
@@ -2719,7 +2685,7 @@
           "change_percent": -0.26,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-28T05:40:15.603984",
+          "timestamp": "2026-12-28T04:40:46.525030",
           "date": "2026-12-28"
         },
         {
@@ -2731,7 +2697,7 @@
           "change_percent": -1.19,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-28T05:40:15.603984",
+          "timestamp": "2026-12-28T04:40:46.525030",
           "date": "2026-12-28"
         },
         {
@@ -2743,7 +2709,7 @@
           "change_percent": 0.15,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-28T05:40:15.603984",
+          "timestamp": "2026-12-28T04:40:46.525030",
           "date": "2026-12-28"
         },
         {
@@ -2755,7 +2721,7 @@
           "change_percent": 0.12,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-28T05:40:15.603984",
+          "timestamp": "2026-12-28T04:40:46.525030",
           "date": "2026-12-28"
         }
       ],
@@ -2767,9 +2733,9 @@
           "previous_close": 6242.54,
           "change": 48.1,
           "change_percent": 0.77,
-          "currency": null,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-28T05:40:15.603984",
+          "timestamp": "2026-12-28T04:40:46.525030",
           "date": "2026-12-28"
         },
         {
@@ -2781,7 +2747,7 @@
           "change_percent": 0.42,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-28T05:40:15.603984",
+          "timestamp": "2026-12-28T04:40:46.525030",
           "date": "2026-12-28"
         }
       ],
@@ -2794,37 +2760,37 @@
         {
           "symbol": "dow",
           "name": "다우존스",
-          "current_price": 50481.92,
-          "previous_close": 50455.94,
-          "change": 25.98,
-          "change_percent": 0.05,
+          "current_price": 50455.9,
+          "previous_close": 50456.11,
+          "change": -0.21,
+          "change_percent": -0.0,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-29T05:40:15.603984",
+          "timestamp": "2026-12-29T04:40:46.525030",
           "date": "2026-12-29"
         },
         {
           "symbol": "sp500",
           "name": "S&P 500",
-          "current_price": 7418.97,
-          "previous_close": 7395.0,
-          "change": 23.97,
-          "change_percent": 0.32,
+          "current_price": 7393.4,
+          "previous_close": 7406.85,
+          "change": -13.45,
+          "change_percent": -0.18,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-29T05:40:15.603984",
+          "timestamp": "2026-12-29T04:40:46.525030",
           "date": "2026-12-29"
         },
         {
           "symbol": "nasdaq",
           "name": "나스닥",
-          "current_price": 25090.63,
-          "previous_close": 25031.82,
-          "change": 58.81,
-          "change_percent": 0.23,
+          "current_price": 24936.33,
+          "previous_close": 25056.54,
+          "change": -120.21,
+          "change_percent": -0.48,
           "currency": "USD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-29T05:40:15.603984",
+          "timestamp": "2026-12-29T04:40:46.525030",
           "date": "2026-12-29"
         }
       ],
@@ -2832,49 +2798,49 @@
         {
           "symbol": "nikkei",
           "name": "닛케이225",
-          "current_price": 60536.52,
+          "current_price": 60755.81,
           "previous_close": 60295.21,
-          "change": 241.31,
-          "change_percent": 0.4,
+          "change": 460.6,
+          "change_percent": 0.76,
           "currency": "JPY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-29T05:40:15.603984",
+          "timestamp": "2026-12-29T04:40:46.525030",
           "date": "2026-12-29"
         },
         {
           "symbol": "hangseng",
           "name": "항셍",
-          "current_price": 22584.47,
+          "current_price": 22496.09,
           "previous_close": 22552.16,
-          "change": 32.31,
-          "change_percent": 0.14,
+          "change": -56.07,
+          "change_percent": -0.25,
           "currency": "HKD",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-29T05:40:15.603984",
+          "timestamp": "2026-12-29T04:40:46.525030",
           "date": "2026-12-29"
         },
         {
           "symbol": "shanghai",
           "name": "상해종합",
-          "current_price": 3560.45,
+          "current_price": 3562.5,
           "previous_close": 3554.26,
-          "change": 6.19,
-          "change_percent": 0.17,
+          "change": 8.24,
+          "change_percent": 0.23,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-29T05:40:15.603984",
+          "timestamp": "2026-12-29T04:40:46.525030",
           "date": "2026-12-29"
         },
         {
           "symbol": "shenzhen",
           "name": "심천성분",
-          "current_price": 10318.2,
+          "current_price": 10317.81,
           "previous_close": 10290.12,
-          "change": 28.08,
+          "change": 27.69,
           "change_percent": 0.27,
           "currency": "CNY",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-29T05:40:15.603984",
+          "timestamp": "2026-12-29T04:40:46.525030",
           "date": "2026-12-29"
         }
       ],
@@ -2882,29 +2848,172 @@
         {
           "symbol": "stoxx50",
           "name": "STOXX 50",
-          "current_price": 6290.64,
-          "previous_close": 0.0,
-          "change": 6290.64,
-          "change_percent": 0,
-          "currency": null,
+          "current_price": 6296.88,
+          "previous_close": 6302.69,
+          "change": -5.81,
+          "change_percent": -0.09,
+          "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-29T05:40:15.603984",
+          "timestamp": "2026-12-29T04:40:46.525030",
+          "date": "2026-12-29"
+        },
+        {
+          "symbol": "ftse",
+          "name": "FTSE 100",
+          "current_price": 10945.5,
+          "previous_close": 10938.5,
+          "change": 7.0,
+          "change_percent": 0.06,
+          "currency": "GBP",
+          "market_state": "CLOSED",
+          "timestamp": "2026-12-29T04:40:46.525030",
           "date": "2026-12-29"
         },
         {
           "symbol": "dax",
           "name": "DAX",
-          "current_price": 26454.58,
-          "previous_close": 26343.32,
-          "change": 111.26,
-          "change_percent": 0.42,
+          "current_price": 26493.64,
+          "previous_close": 26485.78,
+          "change": 7.86,
+          "change_percent": 0.03,
           "currency": "EUR",
           "market_state": "CLOSED",
-          "timestamp": "2026-12-29T05:40:15.603984",
+          "timestamp": "2026-12-29T04:40:46.525030",
           "date": "2026-12-29"
         }
       ],
-      "total_count": 9
+      "total_count": 10
+    },
+    {
+      "date": "2026-12-30",
+      "has_data": true,
+      "us_market": [
+        {
+          "symbol": "dow",
+          "name": "다우존스",
+          "current_price": 50455.9,
+          "previous_close": 50456.11,
+          "change": -0.21,
+          "change_percent": -0.0,
+          "currency": "USD",
+          "market_state": "CLOSED",
+          "timestamp": "2026-12-30T04:40:46.525030",
+          "date": "2026-12-30"
+        },
+        {
+          "symbol": "sp500",
+          "name": "S&P 500",
+          "current_price": 7393.4,
+          "previous_close": 7406.85,
+          "change": -13.45,
+          "change_percent": -0.18,
+          "currency": "USD",
+          "market_state": "CLOSED",
+          "timestamp": "2026-12-30T04:40:46.525030",
+          "date": "2026-12-30"
+        },
+        {
+          "symbol": "nasdaq",
+          "name": "나스닥",
+          "current_price": 24936.33,
+          "previous_close": 25056.54,
+          "change": -120.21,
+          "change_percent": -0.48,
+          "currency": "USD",
+          "market_state": "CLOSED",
+          "timestamp": "2026-12-30T04:40:46.525030",
+          "date": "2026-12-30"
+        }
+      ],
+      "asia_market": [
+        {
+          "symbol": "nikkei",
+          "name": "닛케이225",
+          "current_price": 61016.65,
+          "previous_close": 60564.52,
+          "change": 452.13,
+          "change_percent": 0.75,
+          "currency": "JPY",
+          "market_state": "CLOSED",
+          "timestamp": "2026-12-30T04:40:46.525030",
+          "date": "2026-12-30"
+        },
+        {
+          "symbol": "hangseng",
+          "name": "항셍",
+          "current_price": 22709.03,
+          "previous_close": 22425.24,
+          "change": 283.79,
+          "change_percent": 1.27,
+          "currency": "HKD",
+          "market_state": "CLOSED",
+          "timestamp": "2026-12-30T04:40:46.525030",
+          "date": "2026-12-30"
+        },
+        {
+          "symbol": "shanghai",
+          "name": "상해종합",
+          "current_price": 3557.79,
+          "previous_close": 3553.1,
+          "change": 4.69,
+          "change_percent": 0.13,
+          "currency": "CNY",
+          "market_state": "CLOSED",
+          "timestamp": "2026-12-30T04:40:46.525030",
+          "date": "2026-12-30"
+        },
+        {
+          "symbol": "shenzhen",
+          "name": "심천성분",
+          "current_price": 10232.34,
+          "previous_close": 10274.22,
+          "change": -41.88,
+          "change_percent": -0.41,
+          "currency": "CNY",
+          "market_state": "CLOSED",
+          "timestamp": "2026-12-30T04:40:46.525030",
+          "date": "2026-12-30"
+        }
+      ],
+      "europe_market": [
+        {
+          "symbol": "stoxx50",
+          "name": "STOXX 50",
+          "current_price": 6296.88,
+          "previous_close": 0.0,
+          "change": 6296.88,
+          "change_percent": 0,
+          "currency": "EUR",
+          "market_state": "CLOSED",
+          "timestamp": "2026-12-30T04:40:46.525030",
+          "date": "2026-12-30"
+        },
+        {
+          "symbol": "ftse",
+          "name": "FTSE 100",
+          "current_price": 10945.47,
+          "previous_close": 10938.49,
+          "change": 6.98,
+          "change_percent": 0.06,
+          "currency": "GBP",
+          "market_state": "CLOSED",
+          "timestamp": "2026-12-30T04:40:46.525030",
+          "date": "2026-12-30"
+        },
+        {
+          "symbol": "dax",
+          "name": "DAX",
+          "current_price": 26493.64,
+          "previous_close": 26485.78,
+          "change": 7.86,
+          "change_percent": 0.03,
+          "currency": "EUR",
+          "market_state": "CLOSED",
+          "timestamp": "2026-12-30T04:40:46.525030",
+          "date": "2026-12-30"
+        }
+      ],
+      "total_count": 10
     }
   ]
 }
